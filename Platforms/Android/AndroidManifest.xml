@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application android:allowBackup="true" android:icon="@mipmap/appicon"
+               android:roundIcon="@mipmap/appicon_round" android:supportsRtl="true">
+
+    <!-- Alias requerido por Android para abrir la explicación del uso de permisos de salud. -->
+    <activity-alias
+    android:name="ViewPermissionUsageActivity"
+    android:exported="true"
+    android:targetActivity="com.alduran.stepscounter.PermissionsRationaleActivity"
+    android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+        <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+      </intent-filter>
+    </activity-alias>
+
+  </application>
+
+  <!-- Permite detectar si Health Connect está instalado en el dispositivo. -->
+  <queries>
+    <package android:name="com.google.android.apps.healthdata" />
+  </queries>
+
+  <!-- Lectura de pasos desde Health Connect y permiso de notificaciones en Android 13+. -->
+  <uses-permission android:name="android.permission.health.READ_STEPS" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+</manifest>

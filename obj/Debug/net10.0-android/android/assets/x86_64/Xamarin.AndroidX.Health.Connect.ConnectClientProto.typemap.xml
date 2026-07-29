@@ -1,0 +1,20 @@
+<api type="debug" assembly-name="Xamarin.AndroidX.Health.Connect.ConnectClientProto" mvid="414e1059f53d446e8ac4744417f13c33">
+  <java-to-managed>
+    <entry java-name="androidx/health/platform/client/proto/ChangeProto" managed-name="AndroidX.Health.Platform.Client.Proto.ChangeProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554435" />
+    <entry java-name="androidx/health/platform/client/proto/DataProto" managed-name="AndroidX.Health.Platform.Client.Proto.DataProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554436" />
+    <entry java-name="androidx/health/platform/client/proto/ErrorProto" managed-name="AndroidX.Health.Platform.Client.Proto.ErrorProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554437" />
+    <entry java-name="androidx/health/platform/client/proto/PermissionProto" managed-name="AndroidX.Health.Platform.Client.Proto.PermissionProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554438" />
+    <entry java-name="androidx/health/platform/client/proto/RequestProto" managed-name="AndroidX.Health.Platform.Client.Proto.RequestProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554439" />
+    <entry java-name="androidx/health/platform/client/proto/ResponseProto" managed-name="AndroidX.Health.Platform.Client.Proto.ResponseProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554440" />
+    <entry java-name="androidx/health/platform/client/proto/TimeProto" managed-name="AndroidX.Health.Platform.Client.Proto.TimeProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554441" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="androidx/health/platform/client/proto/ChangeProto" managed-name="AndroidX.Health.Platform.Client.Proto.ChangeProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554435" />
+    <entry java-name="androidx/health/platform/client/proto/DataProto" managed-name="AndroidX.Health.Platform.Client.Proto.DataProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554436" />
+    <entry java-name="androidx/health/platform/client/proto/ErrorProto" managed-name="AndroidX.Health.Platform.Client.Proto.ErrorProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554437" />
+    <entry java-name="androidx/health/platform/client/proto/PermissionProto" managed-name="AndroidX.Health.Platform.Client.Proto.PermissionProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554438" />
+    <entry java-name="androidx/health/platform/client/proto/RequestProto" managed-name="AndroidX.Health.Platform.Client.Proto.RequestProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554439" />
+    <entry java-name="androidx/health/platform/client/proto/ResponseProto" managed-name="AndroidX.Health.Platform.Client.Proto.ResponseProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554440" />
+    <entry java-name="androidx/health/platform/client/proto/TimeProto" managed-name="AndroidX.Health.Platform.Client.Proto.TimeProto, Xamarin.AndroidX.Health.Connect.ConnectClientProto" managed-type-token-id="33554441" />
+  </managed-to-java>
+</api>

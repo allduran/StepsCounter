@@ -1,0 +1,31 @@
+<api>
+  <jcw-types>
+    <type name="PermissionResultCallback" package="crc645308e27e28d38852" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="java.lang.Object" partial_assembly_qualified_name="Plugin.Maui.Health.PermissionResultCallback, Plugin.Maui.Health">
+      <implemented_interfaces>
+        <interface name="androidx.activity.result.ActivityResultCallback" />
+      </implemented_interfaces>
+      <constructors>
+        <constructor name="PermissionResultCallback" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="onActivityResult" method="n_onActivityResult:(Ljava/lang/Object;)V:GetOnActivityResult_Ljava_lang_Object_Handler:AndroidX.Activity.Result.IActivityResultCallbackInvoker, Xamarin.AndroidX.Activity" jni_signature="(Ljava/lang/Object;)V" params="java.lang.Object p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </methods>
+    </type>
+    <type name="KotlinContinuation" package="crc645308e27e28d38852" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="java.lang.Object" partial_assembly_qualified_name="Plugin.Maui.Health.KotlinContinuation, Plugin.Maui.Health">
+      <implemented_interfaces>
+        <interface name="kotlin.coroutines.Continuation" />
+      </implemented_interfaces>
+      <constructors>
+        <constructor name="KotlinContinuation" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+      </constructors>
+      <methods>
+        <method name="getContext" method="n_getContext:()Lkotlin/coroutines/CoroutineContext;:GetGetContextHandler:Kotlin.Coroutines.IContinuationInvoker, Xamarin.Kotlin.StdLib" jni_signature="()Lkotlin/coroutines/CoroutineContext;" retval="kotlin.coroutines.CoroutineContext" is_dynamically_registered="True" />
+        <method name="resumeWith" method="n_resumeWith:(Ljava/lang/Object;)V:GetResumeWith_Ljava_lang_Object_Handler:Kotlin.Coroutines.IContinuationInvoker, Xamarin.Kotlin.StdLib" jni_signature="(Ljava/lang/Object;)V" params="java.lang.Object p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </methods>
+    </type>
+  </jcw-types>
+  <acw-types partial-assembly-name="Plugin.Maui.Health" module-name="Plugin.Maui.Health.dll">
+    <type assembly-qualified-name="Plugin.Maui.Health.PermissionResultCallback, Plugin.Maui.Health, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="plugin.maui.health.PermissionResultCallback" java-key="crc645308e27e28d38852.PermissionResultCallback" managed-key="Plugin.Maui.Health.PermissionResultCallback" partial-assembly-qualified-name="Plugin.Maui.Health.PermissionResultCallback, Plugin.Maui.Health" />
+    <type assembly-qualified-name="Plugin.Maui.Health.KotlinContinuation, Plugin.Maui.Health, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="plugin.maui.health.KotlinContinuation" java-key="crc645308e27e28d38852.KotlinContinuation" managed-key="Plugin.Maui.Health.KotlinContinuation" partial-assembly-qualified-name="Plugin.Maui.Health.KotlinContinuation, Plugin.Maui.Health" />
+  </acw-types>
+</api>

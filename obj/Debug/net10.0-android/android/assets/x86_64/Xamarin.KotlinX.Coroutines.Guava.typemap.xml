@@ -1,0 +1,8 @@
+<api type="debug" assembly-name="Xamarin.KotlinX.Coroutines.Guava" mvid="ac5250d957e34a8ebd3385b09030104d">
+  <java-to-managed>
+    <entry java-name="kotlinx/coroutines/guava/ListenableFutureKt" managed-name="Xamarin.KotlinX.Coroutines.Guava.ListenableFutureKt, Xamarin.KotlinX.Coroutines.Guava" managed-type-token-id="33554434" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="kotlinx/coroutines/guava/ListenableFutureKt" managed-name="Xamarin.KotlinX.Coroutines.Guava.ListenableFutureKt, Xamarin.KotlinX.Coroutines.Guava" managed-type-token-id="33554434" />
+  </managed-to-java>
+</api>

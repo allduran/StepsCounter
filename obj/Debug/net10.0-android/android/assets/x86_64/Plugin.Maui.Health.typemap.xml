@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Plugin.Maui.Health" mvid="fbac21e4f3434fad84c02066c98d7cef">
+  <java-to-managed>
+    <entry java-name="crc645308e27e28d38852/PermissionResultCallback" managed-name="Plugin.Maui.Health.PermissionResultCallback, Plugin.Maui.Health" managed-type-token-id="33554435" />
+    <entry java-name="crc645308e27e28d38852/KotlinContinuation" managed-name="Plugin.Maui.Health.KotlinContinuation, Plugin.Maui.Health" managed-type-token-id="33554436" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc645308e27e28d38852/PermissionResultCallback" managed-name="Plugin.Maui.Health.PermissionResultCallback, Plugin.Maui.Health" managed-type-token-id="33554435" />
+    <entry java-name="crc645308e27e28d38852/KotlinContinuation" managed-name="Plugin.Maui.Health.KotlinContinuation, Plugin.Maui.Health" managed-type-token-id="33554436" />
+  </managed-to-java>
+</api>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StepsCounter.MainPage">
+    <!-- Vista mínima del resumen diario, alimentada por MainPageViewModel. -->
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <!-- Muestra el recuento de pasos obtenido del proveedor de salud. -->
+        <Label Text="{Binding Steps, StringFormat='{0} pasos hoy'}"
+               FontSize="28" 
+               HorizontalOptions="Center"/>
+        
+        <!-- Muestra la distancia estimada, limitada a dos decimales. -->
+        <Label Text="{Binding Kilometers, StringFormat='{0:F2} km recorridos'}"
+               FontSize="22" 
+               HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>

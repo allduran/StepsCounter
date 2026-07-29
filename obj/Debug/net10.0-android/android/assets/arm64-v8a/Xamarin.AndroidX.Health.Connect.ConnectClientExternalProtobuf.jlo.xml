@@ -1,0 +1,5 @@
+<api>
+  <acw-types partial-assembly-name="Xamarin.AndroidX.Health.Connect.ConnectClientExternalProtobuf" module-name="Xamarin.AndroidX.Health.Connect.ConnectClientExternalProtobuf.dll">
+    <type assembly-qualified-name="AndroidX.Health.Platform.Client.Proto.IExperimentalApi, Xamarin.AndroidX.Health.Connect.ConnectClientExternalProtobuf, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="androidx.health.platform.client.proto.ExperimentalApi" java-key="androidx.health.platform.client.proto.ExperimentalApi" managed-key="AndroidX.Health.Platform.Client.Proto.IExperimentalApi" partial-assembly-qualified-name="AndroidX.Health.Platform.Client.Proto.IExperimentalApi, Xamarin.AndroidX.Health.Connect.ConnectClientExternalProtobuf" />
+  </acw-types>
+</api>
