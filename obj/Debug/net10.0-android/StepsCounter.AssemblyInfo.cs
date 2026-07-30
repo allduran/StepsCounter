@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StepsCounter")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+b353641fc5159475240233756aa9e832927d2ec8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+bb27f05e9ee99d037acb9e0c3dfea492e24eb302")]
 [assembly: System.Reflection.AssemblyProductAttribute("StepsCounter")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StepsCounter")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

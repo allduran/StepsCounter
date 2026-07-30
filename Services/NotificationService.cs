@@ -31,4 +31,16 @@ public static class NotificationService
 
         LocalNotificationCenter.Current.Show(notification);
     }
+
+    public static void ShowKmMilestoneNotification(int km)
+    {
+        NotificationRequest notification = new NotificationRequest
+        {
+            NotificationId = 2000 + km,
+            Title = "¡Nuevo kilómetro!",
+            Description = $"Has recorrido {km} km hoy."
+        };
+
+        LocalNotificationCenter.Current.Show(notification);
+    }
 }

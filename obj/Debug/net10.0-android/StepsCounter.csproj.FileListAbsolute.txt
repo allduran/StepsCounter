@@ -2796,13 +2796,5 @@ D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\androi
 D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\assets\x86_64\_Microsoft.Android.Resource.Designer.dll
 D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\assets\x86_64\_Microsoft.Android.Resource.Designer.jlo.xml
 D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\assets\x86_64\_Microsoft.Android.Resource.Designer.typemap.xml
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\typemaps.x86_64.ll
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\environment.x86_64.ll
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\marshal_methods.x86_64.ll
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\compressed_assemblies.x86_64.ll
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\typemaps.x86_64.o
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\environment.x86_64.o
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\compressed_assemblies.x86_64.o
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\marshal_methods.x86_64.o
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\jni_remap.x86_64.o
-D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\app_shared_libraries\x86_64\libxamarin-app.so
+D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\StepsCounter.sourcelink.json
+D:\projects\MAUI_APPS\StepsCounter\StepsCounter\obj\Debug\net10.0-android\android\src\crc64315e326238edd993\StepsForegroundService.java

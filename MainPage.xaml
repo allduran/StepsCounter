@@ -14,5 +14,9 @@
         <Label Text="{Binding Kilometers, StringFormat='{0:F2} km recorridos'}"
                FontSize="22" 
                HorizontalOptions="Center"/>
+
+        <Button Text="Actualizar" Clicked="OnRefreshClicked"/>
+        <Button Text="Iniciar seguimiento" Clicked="OnStartServiceClicked"/>
+        <Button Text="Detener seguimiento" Clicked="OnStopServiceClicked"/>
     </VerticalStackLayout>
 </ContentPage>
